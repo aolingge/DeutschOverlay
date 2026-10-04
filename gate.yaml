@@ -1,0 +1,14 @@
+version: 1
+maxFiles: 10
+denylist:
+  - "**/.env"
+  - "**/.env.*"
+  - "**/secrets/**"
+  - "**/credentials/**"
+  - "**/auth/**"
+  - "**/payments/**"
+  - "**/billing/**"
+  - "**/models/**"
+  - "**/release/**"
+  - "**/installer/**"
+autoMergeAllowlist: []
